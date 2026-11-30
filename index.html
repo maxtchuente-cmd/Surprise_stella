@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#12091b"><title>Pour Stella ❤️</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 35%,#612747,#26132e 48%,#100817);color:#fff2f8;font-family:Georgia,serif;text-align:center;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:linear-gradient(#10081788,#100817dd),url("stella.jpg") center/cover;opacity:.5;z-index:-1}
+main{width:min(900px,92%);margin:auto;padding:55px 0 80px}.tag{font:11px Arial;letter-spacing:5px;color:#ffc0dc;text-transform:uppercase}
+h1{font-size:clamp(50px,12vw,105px);font-weight:normal;letter-spacing:8px;margin:20px 0;text-shadow:0 0 30px #ff69ae}
+p{line-height:1.8;color:#ffe3ef;font-size:clamp(16px,3vw,21px);max-width:650px;margin:15px auto 30px}
+button{border:1px solid #ffd1e5;background:linear-gradient(120deg,#ffd1e5,#ff70b2);color:#42132e;border-radius:40px;padding:16px 27px;font-weight:bold;cursor:pointer;box-shadow:0 0 30px #ff70b277}
+#stage{height:300px;display:grid;place-items:center;position:relative;margin:25px 0}
+.orbit{position:absolute;width:min(75vw,490px);height:min(75vw,490px);border:1px solid #ffc1dc33;border-radius:50%;animation:spin 25s linear infinite}
+.orbit:before,.orbit:after{content:"✦";position:absolute;color:#ffe2a8;font-size:22px;text-shadow:0 0 15px #ff8cbd}.orbit:before{top:8%;left:15%}.orbit:after{right:12%;bottom:12%}
+svg{width:100%;max-width:850px;overflow:visible;filter:drop-shadow(0 0 14px #ff69ae)}
+.draw{font:italic bold 155px "Brush Script MT","Segoe Script",cursive;fill:transparent;stroke:#ffe3f0;stroke-width:2;stroke-linecap:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:write 4.5s ease forwards}
+.fill{font:italic bold 155px "Brush Script MT","Segoe Script",cursive;fill:url(#g);opacity:0;animation:fill 1.5s ease 4s forwards}
+#hint{font:11px Arial;letter-spacing:3px;color:#eab6ce;text-transform:uppercase}
+#letter{display:none;margin:35px auto 0;max-width:720px;padding:clamp(24px,6vw,45px);border:1px solid #ffc1dc66;border-radius:26px;background:#ffffff12;backdrop-filter:blur(12px);box-shadow:0 20px 70px #0007;animation:rise 1s both}
+h2{color:#ffc2dd;font-size:clamp(28px,6vw,45px);font-weight:normal}
+.row{display:flex;align-items:center;gap:14px;text-align:left;margin:12px auto;font:15px/1.6 Arial;color:#ffedf5}
+.row b:first-child{flex:none;border:1px solid #ffacd0;color:#ffacd0;border-radius:50%;width:42px;height:42px;display:grid;place-items:center;font: bold 19px Georgia;box-shadow:0 0 20px #ff70b255}
+.love{font-size:clamp(17px,3vw,21px);line-height:1.9;margin-top:28px}.final{font-size:clamp(32px,7vw,48px);color:#ffacd0;text-shadow:0 0 20px #ff69ae}
+#status{font:12px Arial;color:#e8bbd0;min-height:18px;margin-top:18px}#again{display:none;margin-top:22px;background:transparent;color:#ffd5e7}
+.heart,.fly{position:fixed;z-index:5;pointer-events:none;text-shadow:0 0 15px #ff5da7}.heart{bottom:-40px;animation:up linear forwards}.fly{font:bold italic 23px Georgia;color:#ffd3e5;animation:zig 4.8s ease-in-out forwards;white-space:nowrap}
+@keyframes write{to{stroke-dashoffset:0}}@keyframes fill{to{opacity:1}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}@keyframes up{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}@keyframes zig{0%{opacity:0;transform:translate(0,0)}15%{opacity:1}30%{transform:translate(20vw,15vh) rotate(12deg)}60%{transform:translate(-18vw,40vh) rotate(-12deg)}100%{opacity:0;transform:translate(25vw,80vh)}}
+@media(max-width:600px){#stage{height:230px}.draw,.fill{font-size:115px}.row{font-size:14px}}@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+</style></head><body><main>
+<div class="tag">Une surprise créée spécialement pour toi</div><h1>Stella</h1>
+<p>Il y a des étoiles qui brillent dans le ciel… et puis il y a toi, qui illumines ma vie à ta manière. ✨</p>
+<button id="open">💝 Ouvre ton petit univers</button>
+<div id="stage"><div class="orbit"></div><svg viewBox="0 0 900 260" role="img" aria-label="Stella écrit en lettres lumineuses"><defs><linearGradient id="g"><stop stop-color="#fff"/><stop offset=".5" stop-color="#ff9fc9"/><stop offset="1" stop-color="#ffe4aa"/></linearGradient></defs><text class="draw" x="50%" y="62%" text-anchor="middle">Stella</text><text class="fill" x="50%" y="62%" text-anchor="middle">Stella</text></svg></div>
+<div id="hint">Ton prénom se dessine avec tout mon cœur</div><div id="status">Clique pour lancer la musique et la magie.</div>
+<section id="letter"><h2>STELLA, mon étoile ✨</h2>
+<div class="row"><b>S</b><span><strong>S</strong> comme Sourire : celui qui embellit mes journées.</span></div>
+<div class="row"><b>T</b><span><strong>T</strong> comme Tendresse : celle que je veux t'offrir.</span></div>
+<div class="row"><b>E</b><span><strong>E</strong> comme Évidence : tu as une place unique dans mon cœur.</span></div>
+<div class="row"><b>L</b><span><strong>L</strong> comme Lumière : tu rends les instants plus beaux.</span></div>
+<div class="row"><b>L</b><span><strong>L</strong> comme Loyauté : parce que notre lien compte.</span></div>
+<div class="row"><b>A</b><span><strong>A</strong> comme Amour : le mot qui résume ce que je ressens.</span></div>
+<p class="love">Je ne prétends pas avoir les mots parfaits. Je veux seulement que tu saches que tu comptes énormément pour moi. Ton sourire, ta présence et ta façon d'être rendent ma vie plus douce. Si je pouvais choisir encore, je choisirais de croiser ton chemin une nouvelle fois. ❤️</p><div class="final">Je t'aime, Stella. ❤️</div></section>
+<button id="again">Encore un peu de magie ✨</button></main>
+<audio id="music" src="musique.mp3" preload="auto" loop></audio>
+<script>
+const open=document.querySelector('#open'),letter=document.querySelector('#letter'),music=document.querySelector('#music'),status=document.querySelector('#status'),again=document.querySelector('#again');let done=false;
+function hearts(n=45){const icons=['♥','❤','💕','✦','💗'];for(let i=0;i<n;i++){let e=document.createElement('span');e.className='heart';e.textContent=icons[Math.random()*icons.length|0];e.style.left=Math.random()*100+'vw';e.style.fontSize=16+Math.random()*25+'px';e.style.animationDuration=4+Math.random()*5+'s';e.style.animationDelay=Math.random()+'s';document.body.append(e);setTimeout(()=>e.remove(),11000)}}
+function flying(){let e=document.createElement('span');e.className='fly';e.textContent='STELLA ✦';e.style.left=5+Math.random()*65+'vw';e.style.top=5+Math.random()*15+'vh';document.body.append(e);setTimeout(()=>e.remove(),5000)}
+open.onclick=async()=>{if(!done){done=true;letter.style.display='block';again.style.display='inline-block';open.textContent='La surprise est à toi ❤️';open.disabled=true;hearts(75);for(let i=0;i<5;i++)setTimeout(flying,i*600);setTimeout(()=>letter.scrollIntoView({behavior:'smooth',block:'start'}),900)}try{await music.play();status.textContent='♫ Une mélodie pour accompagner ces mots…'}catch(e){status.textContent='Ajoute musique.mp3 dans le dossier pour entendre la musique.'}};
+again.onclick=()=>{hearts(55);flying()};setInterval(()=>{if(done&&Math.random()>.3)flying()},2600);
+</script></body></html>

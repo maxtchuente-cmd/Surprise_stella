@@ -1,0 +1,11 @@
+SURPRISE STELLA ❤️
+
+1. Extrais le ZIP.
+2. Mets la photo dans le même dossier que index.html, sous le nom exact : stella.jpg
+3. Mets une musique MP3 dans ce dossier, sous le nom exact : musique.mp3
+4. Ouvre index.html dans Chrome.
+
+Au clic, la musique démarre, le prénom Stella se dessine en lettres lumineuses, puis les cœurs et les animations apparaissent avec la déclaration.
+
+Pour une photo PNG ou WEBP, change stella.jpg dans la règle CSS body:before.
+La lecture audio démarre au clic car les navigateurs bloquent généralement la lecture automatique.
